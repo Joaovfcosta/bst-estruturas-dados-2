@@ -6,7 +6,7 @@ Trabalho da disciplina **Estruturas de Dados 2** (Unipê), ministrada pelo Prof.
 - João Victor Ferreira da Costa
 - Bruna Edileuza Ferreira Cavalcante
 
-**Vídeo no YouTube:** [COLE_O_LINK_AQUI]
+**Vídeo no YouTube:** https://youtu.be/k3DlL3VSZlM
 
 ## O que foi implementado
 
